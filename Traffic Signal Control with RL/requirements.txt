@@ -1,0 +1,5 @@
+numpy>=1.26
+torch>=2.2
+PyYAML>=6.0
+
+# Optional visual dashboard: pip install streamlit pandas matplotlib

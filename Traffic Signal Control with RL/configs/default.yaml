@@ -1,0 +1,14 @@
+environment:
+  horizon: 900
+  min_green: 10
+  max_green: 45
+  yellow: 3
+  queue_capacity: 40
+  service_rate: 1
+  arrival_rates: [0.20, 0.20, 0.20, 0.20]
+training:
+  episodes: 100
+  seed: 7
+evaluation:
+  episodes: 5
+  seeds_start: 100
